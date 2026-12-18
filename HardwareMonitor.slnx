@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="server/Monitor.Core/Monitor.Core.csproj" />
+  <Project Path="server/Monitor.Windows/Monitor.Windows.csproj" />
+  <Project Path="server/Monitor.Host/Monitor.Host.csproj" />
+  <Project Path="server/Monitor.Tests/Monitor.Tests.csproj" />
+</Solution>

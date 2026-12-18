@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Monitor.Tests" />
+    <ProjectReference Include="../Monitor.Core/Monitor.Core.csproj" />
+    <ProjectReference Include="../Monitor.Windows/Monitor.Windows.csproj" />
+  </ItemGroup>
+</Project>
